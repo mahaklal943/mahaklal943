@@ -66,7 +66,7 @@ Check out my repositories for more!
 
 ### 🤝 Let's Connect
 
-- 💼 LinkedIn: [Add your LinkedIn profile URL](https://www.linkedin.com/in/mahak-lal-80951027a/)
+- 💼 LinkedIn: [https://www.linkedin.com/in/mahak-lal-80951027a/]
 - 📧 Email: mahaklal943@gmail.com
 - 💻 GitHub: [@mahaklal943](https://github.com/mahaklal943)
 
