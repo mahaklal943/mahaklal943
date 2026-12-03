@@ -43,7 +43,7 @@ I enjoy exploring new technologies, solving problems, and building hands-on proj
 - Machine Learning
 - Artificial Intelligence
 - Generative AI
-- - Cloud Technologies
+- Cloud Technologies
 
 [![My Skills](https://skillicons.dev/icons?i=aws,html,css&perline=3)](https://skillicons.dev)
 ### 📂 Projects
